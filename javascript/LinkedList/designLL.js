@@ -7,7 +7,7 @@ const Node = function (val) {
 //creating a LINKED list
 const MyLinkedList = function () {
   this.head = null;
-  this.siz = 0;
+  this.size= 0;
 };
 
 // adding a new node at the head
@@ -86,3 +86,6 @@ MyLinkedList.prototype.deleteAtIndex = function (index) {
   }
   this.size--;
 };
+
+
+export default MyLinkedList
